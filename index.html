@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brenlock Tackle Co.</title>
+<style>
+/* TEMPLATE: swap every [bracketed] item for Brenlock's real info.
+   Colors and fonts are at the top of :root so they are easy to change. */
+:root{
+  --bg:#f6f7f4; --ink:#14201b; --muted:#56635c; --line:#d8ddd6;
+  --brand:#1f5c4d; --brand-ink:#ffffff; --card:#ffffff; --ph:#e4e9e2;
+  --font-head:"Arial Black",Impact,system-ui,sans-serif;
+  --font-body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{--bg:#101714;--ink:#eef2ee;--muted:#a3b0a8;--line:#2a3630;--brand:#5fb59f;--brand-ink:#08130f;--card:#17211d;--ph:#223029}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding-inline:16px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-head);font-size:1.15rem;letter-spacing:.02em;text-transform:uppercase}
+.logo-box{width:42px;height:42px;border-radius:8px;background:var(--ph);display:grid;place-items:center;font:600 .6rem var(--font-body);color:var(--muted);text-transform:none;letter-spacing:0;text-align:center}
+nav{display:flex;gap:16px;font-size:.95rem}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--brand)}
+.hero{padding-block:48px 40px}
+.hero h1{font-family:var(--font-head);font-size:clamp(2rem,6vw,3.4rem);line-height:1.05;margin:0 0 12px;text-wrap:balance;text-transform:uppercase}
+.hero p{max-width:52ch;color:var(--muted);margin:0 0 20px;font-size:1.1rem}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:700}
+.photo{background:var(--ph);border-radius:10px;display:grid;place-items:center;color:var(--muted);font-size:.9rem;text-align:center;padding:12px;aspect-ratio:4/3;max-width:100%}
+.hero .photo{aspect-ratio:16/9;margin-top:28px}
+section{padding-block:36px;border-top:1px solid var(--line)}
+h2{font-family:var(--font-head);font-size:1.5rem;text-transform:uppercase;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.item h3{margin:0;font-size:1rem}
+.item .meta{color:var(--muted);font-size:.9rem}
+.price{font-weight:700}
+.baits{display:grid;gap:18px}
+.bait{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;align-items:center}
+.bait .photo{aspect-ratio:1/1}
+.bait h3{margin:0 0 6px;font-family:var(--font-head);font-size:1.2rem;text-transform:uppercase}
+.bait p{margin:0 0 8px;color:var(--muted)}
+.bait ul{margin:0 0 10px;padding-left:18px;color:var(--muted);font-size:.95rem}
+@media(max-width:560px){.bait{grid-template-columns:1fr}}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+@media(max-width:640px){.about{grid-template-columns:1fr}}
+.about p{margin:0 0 12px;color:var(--muted)}
+.contact-box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.contact-box p{margin:0 0 8px}
+footer{border-top:1px solid var(--line);padding-block:22px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo"><div class="logo-box">[logo]</div>Brenlock Tackle Co.</div>
+  <nav><a href="#baits">Baits</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>[Short line about Brenlock, like "Soft plastics built for bass"]</h1>
+    <p>[One or two sentences: who makes the baits, where, and what makes them different.]</p>
+    <a class="btn" href="#baits">[See the baits]</a>
+    <div class="photo">[Main photo: a bait, or a catch on a Brenlock bait]</div>
+  </div>
+
+  <section id="baits">
+    <h2>Baits</h2>
+    <!-- To add a bait, copy one whole <article class="bait"> block. -->
+    <div class="baits">
+      <article class="bait">
+        <div class="photo">[profile picture of the bait]</div>
+        <div class="bait-info">
+          <h3>[Bait name]</h3>
+          <p>[What it is and how to fish it.]</p>
+          <ul><li>Size: [size]</li><li>Pack: [count per pack]</li><li>Colors: [colors]</li></ul>
+          <div class="price">[$0.00]</div>
+        </div>
+      </article>
+      <article class="bait">
+        <div class="photo">[profile picture of the bait]</div>
+        <div class="bait-info">
+          <h3>[Bait name]</h3>
+          <p>[What it is and how to fish it.]</p>
+          <ul><li>Size: [size]</li><li>Pack: [count per pack]</li><li>Colors: [colors]</li></ul>
+          <div class="price">[$0.00]</div>
+        </div>
+      </article>
+      <article class="bait">
+        <div class="photo">[profile picture of the bait]</div>
+        <div class="bait-info">
+          <h3>[Bait name]</h3>
+          <p>[What it is and how to fish it.]</p>
+          <ul><li>Size: [size]</li><li>Pack: [count per pack]</li><li>Colors: [colors]</li></ul>
+          <div class="price">[$0.00]</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Brenlock</h2>
+    <div class="about">
+      <div><p>[Short story: who started it, why, and what he fishes for.]</p><p>[One more line, like where the baits are poured or tested.]</p></div>
+      <div class="photo">[photo of the maker or the workbench]</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <p>[How to order or ask a question, like a parent's email or a social account]</p>
+      <p>[Instagram / TikTok / YouTube handle]</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">[Brenlock Tackle Co.] &middot; [year] &middot; Listed on <a href="https://weighin-app.pages.dev" style="color:inherit">Weigh-In</a></div></footer>
+</body>
+</html>
